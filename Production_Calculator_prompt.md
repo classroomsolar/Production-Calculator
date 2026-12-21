@@ -163,6 +163,22 @@ Every connection is a typed, versioned contract; a changed upstream result marks
 - [ ] R397 Grid-unavailability-loss modelling
 - [ ] R398 Auxiliary-load calculation
 
+**Photo and drawing reader (owner decision, 21 Dec 2026 — the same in every engineering calculator; built once and shared):**
+
+- [ ] PR01 Sign in first: users sign in with their personal Gmail (Google sign-in through Firebase), and the calculator opens only after sign-in.
+- [ ] PR02 Projects: the user creates a project with its name and variations, and can clone, copy and paste projects.
+- [ ] PR03 Storage: each project is a folder in that user's personal Google Drive, uploaded photos and PDFs included, so a cloned project keeps them. Nothing is stored on Wix or in the owner's storage.
+- [ ] PR04 Upload: a picture or a PDF from the user's own device only. No Google Lens, no Drive link, no other source.
+- [ ] PR05 Upload notice: remove client names, title blocks, project names and addresses; keep the manufacturer's name visible on any equipment, any brand, because it helps find the exact model; say plainly that on Google's free tier Google may use uploads and its reviewers may read them.
+- [ ] PR06 Reading: Google's Gemini (Gemini 4 Hydrogen through Firebase AI Logic; test Gemini Helium beside it) reads the photo or PDF and returns a structured list of equipment, ratings, maker, model and connections, with "can't read" in place of a guess. It runs on the owner's free Gemini allowance. No API key in page code or in any repository.
+- [ ] PR07 Drawing: the calculator's own code checks that list against sensible value ranges, fills the inputs and draws the single line or model from it.
+- [ ] PR08 Checking: the user edits only what the AI got wrong, and the engineering math runs only after the user confirms every value. AI never calculates or changes a result.
+- [ ] PR09 Hosting: Wix stays as the front page; the calculator runs on Google's free Firebase Hosting, linked from Wix.
+- [ ] PR10 One shared reader: built once and reused in every engineering calculator; each calculator only lists the fields it needs.
+- [ ] PR11 Free beta: the owner and about 6 to 7 colleagues test it at no cost, the owner lists the bugs, and free AI fixes them. Free and paid tiers come only if it goes public.
+- [ ] PR12 Before real drawings: the owner checks the firm's rule on uploading work drawings; testing uses made-up single lines until then.
+- [ ] PR13 Fields this calculator needs from the reader (for example): PV module Pmax, Voc, Isc, Vmp and Imp and inverter kVA and voltage ratings from nameplates or datasheets; block and array layout from site plan drawings.
+
 ## 5. Earlier work still to be completed
 
 - [ ] Export the live 253-asset (or newer) code, compare it with the 240-asset copy, put both in Git, inventory every module.
